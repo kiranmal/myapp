@@ -1,0 +1,27 @@
+import { useState } from "react";
+
+const CounterInFBC = () => {
+  let [count, setCount] = useState(0);
+
+  const incr = () => {
+    setCount(count + 1);
+  };
+  const decre = () => {
+    if (count > 0) {
+      setCount(count - 1);
+    }
+  };
+  const rst = () => {
+    setCount(0);
+  };
+
+  return (
+    <div>
+      <h1>Counter In FBC : {count}</h1>
+      <button onClick={incr}>Increment</button>
+      <button onClick={decre}>Decrement</button>
+      <button onClick={rst}>Reset</button>
+    </div>
+  );
+};
+export default CounterInFBC;

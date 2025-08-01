@@ -1,0 +1,7 @@
+const ParentA = () =>{
+    return (
+        <h1>Hello Parent</h1>
+      
+    )
+}
+export default ParentA;
